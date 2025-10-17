@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Champion Relocation — Moving & Relocation Services | Plano, TX</title>
+  <meta name="description" content="Champion Relocation — family-owned moving & relocation services in Plano and DFW. Residential, commercial, specialty transport, junk removal." />
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="canonical" href="https://championrelo.com/" />
+  <meta name="theme-color" content="#006699">
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap">
+      <div class="brand">
+        <h1>Champion Relocation</h1>
+        <p class="tag">Your stress-free moving partner in DFW</p>
+      </div>
+      <nav class="main-nav">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="services.html">Services</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero wrap">
+      <h2>Professional movers who treat your things like family heirlooms</h2>
+      <p>Champion Relocation is a family-owned moving company serving Plano and the Dallas–Fort Worth area. We provide residential & commercial moves, specialty-item transport, junk removal, and property services with care and integrity.</p>
+      <a class="btn" href="contact.html">Get a Free Estimate</a>
+    </section>
+
+    <section class="wrap quick-info">
+      <article>
+        <h3>Why choose Champion?</h3>
+        <ul>
+          <li>Experienced, background-checked moving crew</li>
+          <li>Fully insured and reliable</li>
+          <li>Competitive pricing and clear quotes</li>
+          <li>Careful handling of specialty items</li>
+        </ul>
+      </article>
+      <article>
+        <h3>Service area</h3>
+        <p>Operating across Plano, Dallas, Frisco, Richardson and all of DFW.</p>
+      </article>
+    </section>
+
+    <section class="wrap" id="services-summary">
+      <h3>Our services</h3>
+      <div class="cards">
+        <div class="card">
+          <h4>Residential Moving</h4>
+          <p>Local & long-distance residential moves with packing options.</p>
+        </div>
+        <div class="card">
+          <h4>Commercial Moves</h4>
+          <p>Office relocation and furniture installation for businesses.</p>
+        </div>
+        <div class="card">
+          <h4>Specialty Items</h4>
+          <p>Pianos, antiques, and fragile items handled with care.</p>
+        </div>
+        <div class="card">
+          <h4>Junk Removal</h4>
+          <p>Quick cleanouts, disposal, and property prep services.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="contact-foot">
+        <p><strong>Phone:</strong> (469) 604-5626</p>
+        <p><strong>Email:</strong> <a href="mailto:you@championrelo.com">you@championrelo.com</a></p>
+        <p>&copy; <span id="year"></span> Champion Relocation</p>
+      </div>
+      <nav class="footer-nav">
+        <a href="about.html">About</a>
+        <a href="services.html">Services</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
